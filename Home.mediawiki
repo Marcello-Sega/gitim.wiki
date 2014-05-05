@@ -6,7 +6,6 @@
 
 Check out the [http://www.gitim.eu/usage-examples usage example page] of the gitim web site [http://www.gitim.eu]
  
-
 ==References==
 
 If you use this code to publish some research results, please read and cite the two following papers.
