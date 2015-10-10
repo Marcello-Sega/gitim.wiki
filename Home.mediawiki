@@ -1,3 +1,6 @@
+### Status
+[![Build Status](https://travis-ci.org/Marcello-Sega/gitim.svg?branch=ITIM)](https://travis-ci.org/Marcello-Sega/gitim)
+
 ==What is GITIM?==
 
 '''GITIM''' is an algorithm to identify interfacial molecules or atoms. It is a generalization of the ITIM algorithm, which was designed for planar interfaces. GITIM, on the contrary, is free from any geometrical constraints and can be used to analyze intrinsic properties of surfaces with arbitrary shape. The present implementation is written in the form of a [http://www.gromacs.org GROMACS] tool. Besides the possibility to identify interfacial molecules, the GITIM implementation allows you to compute intrinsic density profiles and intrinsic profiles of the orientational order parameters.
